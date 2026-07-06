@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 620" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="cropsGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2f593f"/>
+      <stop offset="100%" stop-color="#bae3a4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="620" fill="url(#cropsGrad)"/>
+  <path d="M0 260 C360 110 620 360 980 180 C1230 60 1400 180 1400 0 L0 0 Z" fill="#ffffff" opacity="0.14"/>
+  <rect x="220" y="280" width="930" height="240" rx="110" fill="#ffffff" opacity="0.12"/>
+  <text x="100" y="150" font-family="Inter, Arial, sans-serif" font-size="68" font-weight="800" fill="#ffffff">Crops &amp; Products</text>
+  <text x="100" y="235" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="600" fill="#ffffff">Premium organic varieties with AI quality assurance.</text>
+</svg>

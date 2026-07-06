@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 620" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="methodsGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#335f34"/>
+      <stop offset="100%" stop-color="#97c878"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="620" fill="url(#methodsGrad)"/>
+  <path d="M180 520 C380 420 620 460 860 380 C1120 300 1280 520 1400 420 L1400 620 L0 620 Z" fill="#ffffff" opacity="0.14"/>
+  <circle cx="240" cy="180" r="80" fill="#ffffff" opacity="0.15"/>
+  <text x="100" y="150" font-family="Inter, Arial, sans-serif" font-size="64" font-weight="800" fill="#ffffff">Methods</text>
+  <text x="100" y="238" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="600" fill="#ffffff">Regenerative techniques and AI-driven farm intelligence.</text>
+</svg>
